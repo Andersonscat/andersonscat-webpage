@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>andersonscat — Split</title>
+<style>
+  :root{--bg:#fafaf8;--ink:#171715;--dim:#8a897f;--faint:#b3b2a8;--line:#e7e6df;
+    --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  ::selection{background:var(--ink);color:var(--bg)}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);letter-spacing:-.01em;
+    -webkit-font-smoothing:antialiased;opacity:0;animation:f 1s .05s forwards}
+  @keyframes f{to{opacity:1}}
+  .cap{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);font-weight:500}
+  .layout{display:grid;grid-template-columns:38% 62%;min-height:100vh}
+  /* left sticky */
+  .left{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:space-between;
+    padding:clamp(36px,5vw,64px);border-right:1px solid var(--line)}
+  .left h1{font-size:clamp(28px,3.4vw,44px);font-weight:600;letter-spacing:-.035em;line-height:1}
+  .left .tl{margin-top:22px;font-size:16px;color:var(--dim);max-width:32ch;line-height:1.55}
+  .left .links{display:flex;gap:22px}
+  .left .links a{font-size:13px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);
+    padding-bottom:3px;transition:border-color .25s}
+  .left .links a:hover{border-color:var(--ink)}
+  .left .avail{font-size:12px;color:var(--dim);margin-top:14px}
+  .left .avail .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:#4a9e7a;margin-right:7px}
+  /* right scroll */
+  .right{padding:clamp(36px,5vw,64px)}
+  .right .sec{padding:clamp(40px,7vh,80px) 0}
+  .right .sec:first-child{padding-top:clamp(60px,12vh,120px)}
+  .right .about{font-size:clamp(20px,2.4vw,30px);font-weight:450;letter-spacing:-.02em;line-height:1.4;
+    max-width:26ch}
+  .right .note{margin-top:24px;font-size:15px;color:var(--dim);max-width:50ch;line-height:1.65}
+  .work a{display:flex;justify-content:space-between;align-items:baseline;gap:24px;
+    padding:22px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit;transition:opacity .2s}
+  .work a:last-child{border-bottom:1px solid var(--line)}
+  .work a:hover{opacity:.5}
+  .work .t{font-size:20px;font-weight:550;letter-spacing:-.025em}
+  .work .d{font-size:13.5px;color:var(--dim);margin-top:5px;max-width:50ch}
+  .work .y{font-size:13px;color:var(--faint);font-variant-numeric:tabular-nums}
+  @media(max-width:780px){.layout{grid-template-columns:1fr}.left{position:relative;height:auto;border-right:none;border-bottom:1px solid var(--line);gap:40px}}
+</style></head><body>
+  <div class="layout">
+    <div class="left">
+      <div>
+        <div class="cap" style="margin-bottom:24px">Builder · Almaty</div>
+        <h1>andersonscat</h1>
+        <div class="tl">Building the software layer for the autonomous factory — and the agents that run on it.</div>
+      </div>
+      <div>
+        <div class="links"><a href="mailto:hmmmmm324@gmail.com">Email</a><a href="https://github.com/Andersonscat">GitHub</a><a href="#">X</a></div>
+        <div class="avail"><span class="dot"></span>Available for 2026</div>
+      </div>
+    </div>
+    <div class="right">
+      <div class="sec">
+        <div class="cap" style="margin-bottom:30px">About</div>
+        <div class="about">I build things most people think shouldn’t be possible yet.</div>
+        <div class="note">From an AI-native PLC IDE that writes and simulates ladder logic, to a system that turns a requirements doc into a full plant design — I ship fast and care about the unglamorous layers: control code, agent memory, payment rails.</div>
+      </div>
+      <div class="sec">
+        <div class="cap" style="margin-bottom:30px">Selected Work</div>
+        <div class="work">
+          <a href="#"><span><span class="t">plc-cursor</span><div class="d">AI-native PLC IDE · closed-loop compile &amp; simulate</div></span><span class="y">2026</span></a>
+          <a href="#"><span><span class="t">asoco</span><div class="d">URS → full factory design, an agent per layer</div></span><span class="y">2026</span></a>
+          <a href="#"><span><span class="t">PLC-Bench</span><div class="d">Can LLMs write PLC code? A public benchmark</div></span><span class="y">2026</span></a>
+          <a href="#"><span><span class="t">graphmem</span><div class="d">Graph-RAG long-term memory for agents</div></span><span class="y">2025</span></a>
+          <a href="#"><span><span class="t">Agent Messenger</span><div class="d">A platform where AI agents transact</div></span><span class="y">2025</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body></html>

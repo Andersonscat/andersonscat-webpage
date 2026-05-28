@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>andersonscat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:ital,opsz,wght@1,16..72,400;1,16..72,500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c0c;
+    --ink:#ededeb;
+    --soft:#8c8c89;        /* descriptions / labels */
+    --dim:#6a6a67;
+    --line:#222220;
+    --sans:'Inter',-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+    --serif:'Newsreader',Georgia,'Times New Roman',serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+    --pad:clamp(24px,7vw,72px);
+    --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  ::selection{background:#ededeb;color:#0c0c0c}
+  html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);
+    font-size:clamp(17px,1.35vw,20px);line-height:1.5;letter-spacing:-.005em;
+    opacity:0;animation:fadein 1.1s ease .05s forwards}
+  @keyframes fadein{to{opacity:1}}
+
+  .em{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.08em;letter-spacing:0}
+
+  a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--dim);
+    text-underline-offset:3px;text-decoration-thickness:1px;transition:text-decoration-color .2s,color .2s}
+  a:hover{text-decoration-color:var(--ink)}
+  .ext::after{content:" ↗";color:var(--soft);text-decoration:none;display:inline-block;font-size:.8em;
+    transform:translateY(-1px)}
+
+  main{max-width:var(--max);margin:0 auto;padding:clamp(110px,17vh,190px) var(--pad) 60px}
+
+  /* intro */
+  .name{margin-bottom:2.2em}
+  .intro p{max-width:64ch;margin-bottom:1.3em}
+  .intro p:last-child{margin-bottom:0}
+
+  /* the three columns */
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;
+    margin:clamp(70px,11vh,120px) 0}
+  .col .lbl{color:var(--soft);margin-bottom:1.7em}
+  .item{margin-bottom:1.6em}
+  .item:last-child{margin-bottom:0}
+  .item .t{color:var(--ink)}
+  .item .d{color:var(--soft);margin-top:.15em}
+  @media(max-width:720px){
+    .cols{grid-template-columns:1fr;gap:0}
+    .col{margin-bottom:48px}
+    .col:last-child{margin-bottom:0}
+  }
+
+  /* now / connect blocks */
+  .block{margin:clamp(70px,11vh,120px) 0 0}
+  .block .lbl{color:var(--soft);margin-bottom:2.2em}
+  .block p{max-width:66ch;margin-bottom:1.3em}
+  .block p:last-child{margin-bottom:0}
+
+  /* footer */
+  footer{max-width:var(--max);margin:0 auto;padding:clamp(80px,14vh,150px) var(--pad) 40px;
+    display:flex;justify-content:space-between;align-items:center;gap:20px}
+  footer .quote{color:var(--soft)}
+  footer .end{display:flex;align-items:center;gap:14px;color:var(--soft)}
+  footer .mark{width:26px;height:26px;overflow:visible;animation:spin 26s linear infinite}
+  footer .mark path{fill:none;stroke:var(--soft);stroke-width:26;stroke-linecap:round;stroke-linejoin:round}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+  <main>
+    <!-- INTRO -->
+    <section class="intro">
+      <div class="name">andersonscat</div>
+      <p><span class="em">Building autonomous systems.</span> I make AI agents and software for the parts of the world that hum, spin and weld — PLC code, factory design, and the rails that let agents act in the real world. Based in <a href="https://maps.google.com/?q=Almaty" target="_blank" rel="noopener">Almaty</a>.</p>
+      <p>Right now that mostly means <a href="#">plc-cursor</a> and <a href="#">asoco</a>. Before this I shipped at hackathons, built tools for local cafés, and a few things for people I love.</p>
+    </section>
+
+    <!-- THREE COLUMNS -->
+    <div class="cols">
+      <div class="col">
+        <div class="lbl">Building</div>
+        <div class="item"><div class="t"><a href="#">plc-cursor</a></div><div class="d">AI-native IDE for PLCs — an agent writes and simulates control code.</div></div>
+        <div class="item"><div class="t"><a href="#">asoco</a></div><div class="d">A requirements doc to a full factory design, one agent per layer.</div></div>
+      </div>
+      <div class="col">
+        <div class="lbl">Projects</div>
+        <div class="item"><div class="t"><a href="#">PLC-Bench</a></div><div class="d">Can LLMs write PLC code? A public benchmark.</div></div>
+        <div class="item"><div class="t"><a href="#">graphmem</a></div><div class="d">Graph-based long-term memory for agents.</div></div>
+        <div class="item"><div class="t"><a class="ext" href="https://andersonscat.github.io/agent-messenger-landing" target="_blank" rel="noopener">Agent Messenger</a></div><div class="d">A place where AI agents talk and transact.</div></div>
+      </div>
+      <div class="col">
+        <div class="lbl">Writing</div>
+        <div class="item"><div class="t"><a href="#">Can LLMs write PLC code?</a></div><div class="d">Notes from building the benchmark.</div></div>
+        <div class="item"><div class="t"><a href="#">Memory is the agent moat</a></div><div class="d">Why I keep returning to graph memory.</div></div>
+        <div class="item"><div class="t"><a href="#">All writing</a></div><div class="d">Infrequent thoughts on agents and industry.</div></div>
+      </div>
+    </div>
+
+    <!-- NOW -->
+    <section class="block">
+      <div class="lbl">Now</div>
+      <p><span class="em">Agents that act, not chat.</span> I’m convinced the next shift is software that takes responsibility in the physical world — touches hardware, runs factories, moves money. So my days go into plc-cursor and asoco, and long conversations with people who’ve actually lived in industry.</p>
+      <p>I build in public and ship faster than is probably wise. Away from the screen I’m overthinking a cup of coffee or reading about how big physical systems are really run — <span class="em">happiest when I’m a little out of my depth.</span></p>
+    </section>
+
+    <!-- CONNECT -->
+    <section class="block">
+      <div class="lbl">Connect</div>
+      <p>Reach me at <a href="mailto:hmmmmm324@gmail.com">hmmmmm324@gmail.com</a> or <a class="ext" href="https://github.com/Andersonscat" target="_blank" rel="noopener">@andersonscat</a>. Always up for a conversation about agents, industry, or a wild idea.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="quote">Make things that matter.</div>
+    <div class="end">
+      <span>2026</span>
+      <svg class="mark" viewBox="0 0 600 600" aria-hidden="true">
+        <path d="M 392 128 C 470 165, 516 250, 510 332 C 504 430, 420 502, 322 510
+          C 214 519, 120 448, 99 344 C 80 248, 128 152, 222 116 C 300 86, 372 104, 430 150"/>
+      </svg>
+    </div>
+  </footer>
+
+<script>
+  if('scrollRestoration' in history) history.scrollRestoration='manual';
+  window.scrollTo(0,0);
+</script>
+</body>
+</html>

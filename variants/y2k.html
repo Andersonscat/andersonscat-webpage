@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASSYL — Retro-Future</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--ink:#eafgff;--mag:#ff2bd6;--cyan:#21e6ff;--vio:#7a5cff}
+  body{min-height:100vh;color:#eef;font-family:'Space Mono',monospace;overflow-x:hidden;
+    background:#06030f;
+    background-image:
+      radial-gradient(1100px 600px at 50% -10%, #2a0b5e 0%, transparent 60%),
+      radial-gradient(900px 700px at 100% 100%, #0b3b6b 0%, transparent 55%),
+      radial-gradient(800px 700px at 0% 90%, #5e0b46 0%, transparent 55%);
+    background-attachment:fixed}
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.06;
+    background:repeating-linear-gradient(0deg,#fff 0 1px,transparent 1px 3px)}
+  ::selection{background:var(--mag);color:#000}
+  .shell{position:relative;z-index:2;max-width:1000px;margin:0 auto;padding:30px 22px 80px}
+  .nav{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .nav .b{font-family:'Orbitron';font-weight:700;letter-spacing:.3em;color:var(--cyan)}
+  .nav a{color:#bcd;text-decoration:none;margin-left:18px}.nav a:hover{color:var(--mag)}
+  .hero{text-align:center;padding:70px 0 30px}
+  .eye{font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:var(--mag)}
+  h1{font-family:'Orbitron';font-weight:900;font-size:clamp(42px,12vw,140px);line-height:.9;margin:18px 0;
+    letter-spacing:.02em;
+    background:linear-gradient(180deg,#fff 0%,#cfe6ff 38%,#7fb4ff 50%,#b07bff 62%,#ff66e0 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+    text-shadow:0 0 1px rgba(255,255,255,.2)}
+  .sub{max-width:54ch;margin:0 auto;font-size:15px;line-height:1.8;color:#cdd6f5}
+  .sub b{color:var(--cyan)}
+  .chips{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:46px}
+  .chip{border:1px solid var(--vio);border-radius:30px;padding:9px 18px;font-size:13px;
+    background:rgba(122,92,255,.08);transition:.2s;cursor:pointer}
+  .chip:hover{border-color:var(--mag);color:var(--mag);background:rgba(255,43,214,.08)}
+  .chip b{color:var(--cyan);font-weight:700}
+  .list{margin-top:60px;border-top:1px solid rgba(255,255,255,.12)}
+  .li{display:flex;justify-content:space-between;align-items:center;padding:20px 8px;
+    border-bottom:1px solid rgba(255,255,255,.12);transition:.2s}
+  .li:hover{padding-left:18px;background:rgba(33,230,255,.05)}
+  .li .t{font-family:'Orbitron';font-weight:500;font-size:clamp(20px,3.5vw,30px)}
+  .li .d{color:#aeb8da;font-size:13px;max-width:42ch}
+  .li .y{color:var(--mag);font-size:13px}
+  .cta{text-align:center;margin-top:64px}
+  .cta a{font-family:'Orbitron';font-weight:700;font-size:clamp(22px,5vw,40px);text-decoration:none;
+    color:#fff;border:1px solid var(--cyan);padding:16px 34px;border-radius:40px;display:inline-block;transition:.2s}
+  .cta a:hover{background:var(--cyan);color:#06030f}
+</style></head>
+<body>
+<div class="shell">
+  <div class="nav"><span class="b">ASSYL</span><span><a href="#">WORK</a><a href="#">ABOUT</a><a href="mailto:hmmmmm324@gmail.com">CONTACT</a></span></div>
+  <div class="hero">
+    <div class="eye">// AI · INDUSTRY · 2026</div>
+    <h1>ASSYL</h1>
+    <p class="sub">I build the software layer for the <b>autonomous factory</b> — AI-native tools for PLC programming &amp; plant design, plus the memory and payment rails agents run on.</p>
+    <div class="chips">
+      <span class="chip"><b>›</b> AI Agents</span>
+      <span class="chip"><b>›</b> Industrial Automation</span>
+      <span class="chip"><b>›</b> Graph Memory</span>
+      <span class="chip"><b>›</b> x402 Payments</span>
+    </div>
+  </div>
+  <div class="list">
+    <div class="li"><span><div class="t">plc-cursor</div><div class="d">AI-native PLC IDE, closed-loop compile/simulate.</div></span><span class="y">2026</span></div>
+    <div class="li"><span><div class="t">asoco</div><div class="d">URS → full factory design, an agent per layer.</div></span><span class="y">2026</span></div>
+    <div class="li"><span><div class="t">PLC-Bench</div><div class="d">Public benchmark: can LLMs write PLC code?</div></span><span class="y">2026</span></div>
+    <div class="li"><span><div class="t">graphmem</div><div class="d">Graph-RAG long-term memory for agents.</div></span><span class="y">2025</span></div>
+    <div class="li"><span><div class="t">Agent Messenger</div><div class="d">A platform where AI agents transact.</div></span><span class="y">2025</span></div>
+  </div>
+  <div class="cta"><a href="mailto:hmmmmm324@gmail.com">INITIATE CONTACT →</a></div>
+</div>
+</body></html>
